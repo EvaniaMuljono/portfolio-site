@@ -5,7 +5,7 @@ import { useState, type FormEvent } from "react";
  * The access key is meant to be public (it only allows sending to the email it was created for).
  * Until a key is pasted below, the form falls back to opening the visitor's email app.
  */
-const WEB3FORMS_KEY = "";
+const WEB3FORMS_KEY = "6b9762da-5f97-4c83-aea7-6628b06277a8";
 const EMAIL = "evania.muljono8@gmail.com";
 
 const TOPICS = ["Job opportunity", "Project help", "Something else"];
