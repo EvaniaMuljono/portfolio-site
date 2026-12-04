@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Mono:wght@300;400&family=Instrument+Sans:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 43 33% 96%;
+    --foreground: 46 7% 9%;
+
+    --card: 43 33% 96%;
+    --card-foreground: 46 7% 9%;
+
+    --popover: 43 33% 96%;
+    --popover-foreground: 46 7% 9%;
+
+    --primary: 158 30% 24%;
+    --primary-foreground: 43 33% 96%;
+
+    --secondary: 43 20% 94%;
+    --secondary-foreground: 46 7% 9%;
+
+    --muted: 40 12% 92%;
+    --muted-foreground: 40 5% 34%;
+
+    --accent: 158 30% 24%;
+    --accent-foreground: 43 33% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 36 10% 82%;
+    --input: 36 10% 82%;
+    --ring: 158 30% 24%;
+
+    --radius: 0rem;
+
+    --font-serif: 'EB Garamond', Georgia, serif;
+    --font-sans: 'Instrument Sans', system-ui, sans-serif;
+    --font-mono: 'DM Mono', 'Courier New', monospace;
+
+    --ink-faint: 35 3% 62%;
+    --accent-warm: 33 25% 40%;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply text-foreground;
+    background-color: hsl(var(--background));
+    background-image:
+      linear-gradient(rgba(43, 77, 63, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(43, 77, 63, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    font-family: var(--font-serif);
+    font-size: 18px;
+    line-height: 1.75;
+    font-weight: 400;
+    overflow-x: hidden;
+  }
+
+  /* Grid is applied directly as body background-image so it sits behind all content */
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply px-6 py-10 md:px-12 lg:px-24 xl:px-32;
+  }
+
+  .content-max {
+    @apply max-w-3xl mx-auto;
+  }
+
+  .heading-display {
+    font-family: var(--font-serif);
+    @apply text-5xl md:text-6xl lg:text-7xl font-normal tracking-tight leading-[1.15];
+    letter-spacing: -0.01em;
+  }
+
+  .heading-section {
+    font-family: var(--font-serif);
+    @apply text-3xl md:text-4xl font-normal tracking-tight;
+  }
+
+  .body-large {
+    font-family: var(--font-serif);
+    @apply text-lg md:text-xl leading-[1.85] font-normal;
+  }
+
+  .label-caps {
+    font-family: var(--font-mono);
+    @apply text-xs uppercase tracking-[0.15em] font-light;
+  }
+
+  .section-label {
+    font-family: var(--font-mono);
+    @apply text-sm font-light uppercase tracking-[0.15em] text-primary flex items-center gap-4 mb-0;
+  }
+
+  .section-label span {
+    @apply text-[hsl(var(--ink-faint))] text-[0.6rem];
+  }
+
+  .section-divider {
+    @apply flex items-center gap-6 mb-6;
+  }
+
+  .section-divider::after {
+    content: '';
+    flex: 1;
+    height: 0.5px;
+    @apply bg-border;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}

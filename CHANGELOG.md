@@ -1,0 +1,114 @@
+# Changelog
+
+All notable changes to this project are documented here.
+
+## Entry Format
+
+Each entry follows this structure:
+
+- **Description**: What was changed
+- **Why**: Reason for the change
+- **Date**: When it was changed
+- **Files changed**: List of affected files
+
+---
+
+<!-- Add new entries below this line, newest first -->
+
+## 2026-12-04
+
+- **Description**: Content accuracy and credibility pass, plus new ways to reach Eva. Hero caption now uses her full name and a headshot with more natural color. Experience block (renamed from Work) now shows Trifetch AI growth internship, Lin-Zhi International and GWiB co-presidency instead of the research assistant role. Trifetch voice agent described as an integration for website conversion (not "built" or "shipped"), with the result "21 inbound leads while live". 360 review stat and quotes keep the "360° review" label for credibility and explain it in plain language. Shape key square relabeled "Execution: Launches, operations". New contact form (Web3Forms) and GitHub button. New "Programs I ran" section with Luma links, RSVPs, check-ins and survey results for three GWiB programs, and 31 new members since Eva became co-president. README rewritten as a product case study. Fact-check against source documents: corrected the Forge Tool price multiple (2.1x to 2.8x unit cost instead of "2.4x margin"), Eva's roles (product lead, GTM lead, production to R&D), and dates for OmicXHealth (Nov 2025), ProSmile (2020) and the C. elegans paper (2021).
+- **Why**: Every claim on the site should be accurate and backed by a source, recruiters need clear proof of leadership and impact, and visitors need an easy way to reach Eva
+- **Date**: 2026-12-04
+- **Files changed**: `src/components/specimen/` (`SpecimenHero.tsx`, `AboutIntro.tsx`, `FactSheet.tsx`, `WorkMosaic.tsx`, `PeerReview.tsx`, `ShapeKey.tsx`, `ResearchSection.tsx`, `ContactSection.tsx`, new: `ContactForm.tsx`, `GwibPrograms.tsx`), `src/pages/Index.tsx`, `src/styles/specimen.css`, `public/photos/eva-headshot.jpg`, `README.md`, `CLAUDE.md`
+
+## 2026-12-03
+
+- **Description**: Brought back all content from the previous site in the Specimen style (work roles and education, research papers, values, currently, vision) and added real photos (headshot, Lin-Zhi team, Idea Lab, presenting, volunteering, church). Made every section more compact and trimmed copy to short labels. New headline "From data into business decisions" with Eva's headshot in place of the rotating specimen. New Peer review section with three quotes from Eva's 360 leadership review, and a "10/10 respect, from all 5 reviewers" stat in the fact sheet (replacing "3 yrs in diagnostics", which is still in the hero).
+- **Why**: Keep everything from the old site while making the new design feel less text heavy, more personal and easier to scan, and add outside validation from people Eva has worked with
+- **Date**: 2026-12-03
+- **Files changed**: `src/pages/Index.tsx`, `src/components/specimen/` (`SpecimenHero.tsx`, `FactSheet.tsx`, `WorkMosaic.tsx`, `PathSection.tsx`, `ContactSection.tsx`, `SiteNav.tsx`, new: `AboutIntro.tsx`, `PeerReview.tsx`, `ResearchSection.tsx`, `ValuesSection.tsx`, `CurrentlySection.tsx`), `src/styles/specimen.css`, `public/photos/` (new), `CLAUDE.md`
+
+## 2026-12-01
+
+- **Description**: Specimen redesign of the home page. New sections: hero with the "Fig. 1" specimen (blurred "as collected" vs sharp "as decided" behind glass), shape key, 30-second fact sheet, selected work tiles with hover-animated shapes and links to the case study PDFs, scroll-driven career ribbon with timeline, and a new contact block. New palette (Magical Moonlight, Neverything, Ateneo Blue, Polar Drift, Sea Buckthorn, Miami Coral), fonts (Archivo, Plus Jakarta Sans, Martian Mono) and grainy geometric shapes. Updated page title and description. Old section components are kept but no longer rendered.
+- **Why**: Make the site bolder and more memorable while staying concise and recruiter-focused for biotech product management roles, using the new moodboard
+- **Date**: 2026-12-01
+- **Files changed**: `src/pages/Index.tsx`, `src/components/specimen/` (new: `ShapeSprite.tsx`, `SiteNav.tsx`, `SpecimenHero.tsx`, `ShapeKey.tsx`, `FactSheet.tsx`, `WorkMosaic.tsx`, `PathSection.tsx`, `ContactSection.tsx`), `src/styles/specimen.css` (new), `src/main.tsx`, `index.html`, `CLAUDE.md`
+
+## 2026-04-02
+
+- **Description**: Converted the three Values cards (People-Driven, Community, Stewardship) into 3D flip cards. Clicking a card flips it 180° on the Y-axis to reveal a full-bleed photo on the back; clicking again flips it back. Added keyboard accessibility and fixed card heights to prevent layout shift. Also added `assetsInclude` for uppercase `.JPG` files in Vite config.
+- **Why**: Make the Values section more interactive and visually engaging by connecting each value to a real photo
+- **Date**: 2026-04-02
+- **Files changed**: `src/components/LeadershipSection.tsx`, `vite.config.ts`
+
+## 2026-04-01
+
+- **Description**: Redesigned Projects and Academic Research card layout — introduced a shared `ProjectCard` component with three zones: header (title, date, pill tags), deck preview band (clickable thumbnail, preview info, "Open" CTA), and 2×2 detail grid with rounded inner elements. Converted ResearchSection to a data-driven pattern. Removed old CardOverlay, icon headers, and inline card markup.
+- **Why**: Match a new card design mockup with better visual hierarchy, clearer PDF preview interaction, and consistent structure across both sections
+- **Date**: 2026-04-01
+- **Files changed**: `src/components/ProjectCard.tsx` (new), `src/components/ExperienceSection.tsx`, `src/components/ResearchSection.tsx`
+
+## 2026-03-29 (Round 3)
+
+- **Description**: DNA helix visual improvements — added floating drop-shadow, SVG fade mask on ends, moved helix to its own sticky layer so it extends past the hero section without being clipped, repositioned further right and upward. Reduced section spacing (`py-16` → `py-10`). Increased chat UI height (`max-h-[70vh]` → `max-h-[85vh]`, `py-8` → `py-3`). Increased section title font size (`0.65rem` → `text-sm`).
+- **Why**: DNA helix was visibly cut off at the hero boundary, sections had too much vertical spacing, chat UI had excess whitespace, and section labels were too small
+- **Date**: 2026-03-29
+- **Files changed**: `src/components/HeroSection.tsx`, `src/pages/Index.tsx`, `src/components/AboutSection.tsx`, `src/index.css`
+
+## 2026-03-29 (Round 2)
+
+- **Description**: Fixed scroll-driven split animation — AboutSection content no longer squishes during the transition (uses curtain reveal with fixed 50vw inner div). Removed spring smoothing so animation is perfectly locked to scroll position. Added scroll pause at 50:50 view — the viewer must scroll again to continue to the rest of the page (300vh container, animation completes at midpoint).
+- **Why**: Chat bubbles looked compressed during the width transition, scroll bled past before the split completed, and there was no visual pause at the final 50:50 layout
+- **Date**: 2026-03-29
+- **Files changed**: `src/hooks/useHeroSplitScroll.ts`, `src/pages/Index.tsx`
+
+## 2026-03-29
+
+- **Description**: Added scroll-driven hero split animation on desktop. Page loads with HeroSection at full viewport width, then as the user scrolls, the AboutSection slides in from the left while HeroSection shrinks to 50% width. Created two new hooks (`useHeroSplitScroll`, `useIsDesktop`), restructured Index.tsx with a sticky scroll container, and updated AboutSection/HeroSection to accept animation-related props. Mobile layout remains unchanged (stacked).
+- **Why**: To create an engaging reveal effect where the About section appears via scroll-driven animation instead of traditional page scrolling
+- **Date**: 2026-03-29
+- **Files changed**: `src/hooks/useHeroSplitScroll.ts` (new), `src/hooks/useIsDesktop.ts` (new), `src/pages/Index.tsx`, `src/components/AboutSection.tsx`, `src/components/HeroSection.tsx`
+
+## 2026-03-25 (Round 2)
+
+- **Description**: Visual and structural fixes after initial aesthetic overhaul. Fixed grid background not showing (z-index fix). Reduced section spacing from py-28 to py-16. Restructured Work section so cards only wrap descriptions (titles stay outside). Moved OmicXHealth, Diskify, and ProSmile project cards from Research into the Projects section. Trimmed Research section to only contain the two academic papers. Changed Vision section background to dark green (#2B4D3F) with cream text. Made Currently section cards equal height. Replaced subtle footer text links with prominent green square buttons for Email and LinkedIn.
+- **Why**: To fix visual issues and correct content placement across sections after the initial redesign
+- **Date**: 2026-03-25
+- **Files changed**: `src/index.css`, `src/components/WorkSection.tsx`, `src/components/ExperienceSection.tsx`, `src/components/ResearchSection.tsx`, `src/components/VisionSection.tsx`, `src/components/CurrentlySection.tsx`, `src/components/FooterSection.tsx`
+
+## 2026-03-25
+
+- **Description**: Full aesthetic overhaul — transformed the portfolio from a warm brown/gold decorative style to a minimal, editorial, print-inspired design. Changed fonts to EB Garamond + DM Mono + Instrument Sans, color palette to cream (#F9F7F2) + deep green (#2B4D3F), added subtle grid background, sharp corners, and narrower content width. Restyled all components: Navbar (mono links, no CTA), HeroSection (kept DNA helix + color-cycling in green, removed FloatingOrb/parallax, added eyebrow label + scroll hint), AboutSection (recolored chat UI to green palette), CurrentlySection (removed curtain effect, cream cards with shadow), LeadershipSection (renamed "Values", shadow cards, removed Card3D), ExperienceSection (renamed "Projects", card layout with shadows), ResearchSection (recolored green, kept shadows), VisionSection (removed dark gradient), FooterSection (centered layout, mono links). Created new WorkSection with Santa Clara University and Lin-Zhi International entries. Reordered page layout: Hero → About → Work → Projects → Research → Values → Vision → Currently → Footer.
+- **Why**: To adopt a cleaner, editorial aesthetic that better reflects a professional biotech + business identity
+- **Date**: 2026-03-25
+- **Files changed**: `src/index.css`, `tailwind.config.ts`, `src/pages/Index.tsx`, `src/components/Navbar.tsx`, `src/components/HeroSection.tsx`, `src/components/AboutSection.tsx`, `src/components/WorkSection.tsx` (new), `src/components/ExperienceSection.tsx`, `src/components/ResearchSection.tsx`, `src/components/LeadershipSection.tsx`, `src/components/VisionSection.tsx`, `src/components/CurrentlySection.tsx`, `src/components/FooterSection.tsx`, `src/components/AnimatedSection.tsx`
+
+## 2026-03-23
+
+- **Description**: Full rewrite of the About section chat conversation — now a multi-round interactive flow with 3 phases (intro, background story, current pursuits), two visitor interaction points, typing indicators, avatar bob animation, and 4 navigation buttons at the end that scroll to Projects, Research, Currently, and Contact sections. Also added `id="currently"` to CurrentlySection for scroll targeting.
+- **Why**: To create a more engaging, guided conversation experience that walks visitors through Evania's story and naturally directs them to explore the rest of the portfolio
+- **Date**: 2026-03-23
+- **Files changed**: `src/components/AboutSection.tsx`, `src/components/CurrentlySection.tsx`
+
+## 2026-03-19
+
+- **Description**: Integrated About Me section into the Hero area using a stacked half-and-half layout so both are visible on page load without scrolling. Also swapped hero icon order (About first, Research second) and removed "Biotech & MBA Fusion" subtitle.
+- **Why**: To give visitors immediate visibility into who Evania is as soon as the website loads, without needing to scroll
+- **Date**: 2026-03-19
+- **Files changed**: `src/pages/Index.tsx`, `src/components/HeroSection.tsx`, `src/components/AboutSection.tsx`
+
+## 2026-03-17
+
+- **Description**: Changed browser tab title from "Biotech + Business | Ethical Innovation in Silicon Valley" to "Evania Muljono's Portfolio"
+- **Why**: Tab title didn't reflect the portfolio owner's name
+- **Date**: 2026-03-17
+- **Files changed**: `index.html`
+
+## 2026-03-16
+
+- **Description**: Added changelog rule to CLAUDE.md and created CHANGELOG.md template
+- **Why**: To ensure all future changes are documented with description, reason, date, and affected files
+- **Date**: 2026-03-16
+- **Files changed**: `CLAUDE.md`, `CHANGELOG.md`
