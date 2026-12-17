@@ -13,6 +13,7 @@ type Tile = {
   line: string;
   result: string;
   pdf?: string; // file in /public, opens in a new tab
+  link?: { href: string; label: string }; // external page; makes the whole tile clickable
   caseFile?: { label: string; text: string }[];
   art: ReactNode;
 };
@@ -43,6 +44,7 @@ const TILES: Tile[] = [
     title: "Trifetch AI",
     line: "Added an AI voice agent to the website to convert more visitors.",
     result: "21 inbound leads while live",
+    link: { href: "https://www.linkedin.com/feed/update/urn:li:activity:7501361331619569664/", label: "LinkedIn post" },
     art: (
       <>
         <svg className="sqg" viewBox="0 0 300 120">
@@ -125,20 +127,26 @@ const TILES: Tile[] = [
 const WorkTile = ({ t }: { t: Tile }) => {
   const [open, setOpen] = useState(false);
   return (
-    <article className={`tile ${t.cls} grainy`}>
+    <article className={`tile ${t.cls} grainy${t.link ? " linked" : ""}`}>
+      {t.link && (
+        <a className="tile-link" href={t.link.href} target="_blank" rel="noopener noreferrer" aria-label={`${t.title}: ${t.link.label}`} />
+      )}
       <div className="art" aria-hidden="true">{t.art}</div>
       <div className="top mono"><span>{t.tag}</span></div>
       <div className="bot">
         <h3 className="cond">{t.title}</h3>
         <p>{t.line}</p>
         <div className="res"><span className="mono">Result</span><span>{t.result}</span></div>
-        {(t.caseFile || t.pdf) && (
+        {(t.caseFile || t.pdf || t.link) && (
           <div className="acts">
             {t.caseFile && (
               <button type="button" className="act" aria-expanded={open} onClick={() => setOpen(true)}>Case file +</button>
             )}
             {t.pdf && (
               <a className="act" href={t.pdf} target="_blank" rel="noopener noreferrer">PDF &rarr;</a>
+            )}
+            {t.link && (
+              <a className="act" href={t.link.href} target="_blank" rel="noopener noreferrer">{t.link.label} &rarr;</a>
             )}
           </div>
         )}

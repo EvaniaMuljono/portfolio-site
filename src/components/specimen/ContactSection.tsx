@@ -1,8 +1,7 @@
 import { Glyph } from "./ShapeSprite";
 import ContactForm from "./ContactForm";
 
-// To add a résumé button: put the PDF in /public (for example resume.pdf) and add
-// <a className="btn line" href="/resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+// Résumé PDF lives in /public. To update it, replace Evania_Muljono_Resume.pdf with a new file of the same name.
 const ContactSection = () => (
   <section className="contact grainy" id="contact">
     <figure className="fig">
@@ -12,7 +11,7 @@ const ContactSection = () => (
       <h2 className="cond">Reach<br /><em>out.</em></h2>
       <p>Biotech product and strategy roles, or a project you want help with. Bay Area.</p>
       <div className="btns">
-        <a className="btn solid" href="mailto:evania.muljono8@gmail.com">Email me</a>
+        <a className="btn solid" href="/Evania_Muljono_Resume.pdf" download="Evania_Muljono_Resume.pdf">Résumé &darr;</a>
         <a className="btn line" href="https://www.linkedin.com/in/evania-muljono" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a className="btn line" href="https://github.com/EvaniaMuljono" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>

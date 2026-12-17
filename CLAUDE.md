@@ -32,16 +32,16 @@ Rendered by `src/pages/Index.tsx` from `src/components/specimen/`:
 1. `SiteNav` — navigation
 2. `SpecimenHero` — headline ("From data into business decisions") + headshot framed by the four key shapes
 3. `ShapeKey` — legend for the four shapes
-4. `AboutIntro` — work roles and education as two color blocks
-5. `FactSheet` — 30-second summary in color blocks
-6. `WorkMosaic` — project tiles (art built from the shape key, moves on hover); "Case file" opens the full write-up over the tile
-7. `PeerReview` — real quotes from people Eva worked with (add them to `REVIEWS` in `PeerReview.tsx`; hidden while empty; never invent quotes)
+4. `PeerReview` — real quotes from people Eva worked with, as open colored pull quotes (no boxes); shared attribution shown once (add them to `REVIEWS` in `PeerReview.tsx`; never invent quotes)
+5. `AboutIntro` — experience and education as two color blocks
+6. `FactSheet` — 30-second summary in color blocks
+7. `WorkMosaic` — project tiles (art built from the shape key, moves on hover); "Case file" opens the full write-up over the tile; `link` makes a whole tile clickable
 7b. `GwibPrograms` — programs Eva ran as GWiB co-president, with Luma links, RSVPs, check-ins and survey results (real numbers only)
 8. `ResearchSection` — the two undergraduate papers
 9. `PathSection` — vision, career ribbon (words move with scroll), timeline, photo figures
 10. `ValuesSection` — three values with photos
 11. `CurrentlySection` — reading, learning, eating, building
-12. `ContactSection` + `SiteFooter`; `ContactForm` inside it sends messages to Eva's inbox via Web3Forms (paste the access key into `WEB3FORMS_KEY`; without a key it opens the visitor's email app)
+12. `ContactSection` + `SiteFooter` (résumé download: `public/Evania_Muljono_Resume.pdf`); `ContactForm` inside it sends messages to Eva's inbox via Web3Forms (paste the access key into `WEB3FORMS_KEY`; without a key it opens the visitor's email app)
 
 Photos are web-sized copies in `public/photos/` (originals in `src/assets/` and the Professional Pic folder).
 `ShapeSprite` holds every shared SVG shape, gradient and grain filter; render it once at the top of the page.

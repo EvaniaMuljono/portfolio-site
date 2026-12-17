@@ -11,6 +11,7 @@ const SiteNav = () => (
       <li><a href="#work">Work</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#path">Path</a></li>
+      <li><a href="/Evania_Muljono_Resume.pdf" download="Evania_Muljono_Resume.pdf">Résumé</a></li>
       <li><a href="#contact" className="cta">Reach out</a></li>
     </ul>
   </nav>

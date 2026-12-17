@@ -11,7 +11,6 @@ const SpecimenHero = () => (
       </div>
       <h1 className="cond">
         From <span className="b">data</span> into business decisions
-        <svg className="htri" aria-hidden="true"><use href="#s-tri3" /></svg>
       </h1>
       <p>Three years in diagnostics, from production to R&amp;D. Now building the business side.</p>
       <div className="btns">

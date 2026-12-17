@@ -2,8 +2,8 @@ import { Glyph } from "./ShapeSprite";
 
 /**
  * Programs Eva ran as co-president of Graduate Women in Business (SCU).
- * Numbers come from Luma (RSVPs, check-ins) and GWiB post-event surveys. Only use real numbers;
- * leave a stat out until it is confirmed. Quotes are exact survey comments, unattributed.
+ * Numbers come from Luma (RSVPs, check-ins) and GWiB post-event surveys. Only use real numbers.
+ * Every card has the same structure so they line up: two headline stats and one short note.
  */
 type Program = {
   date: string;
@@ -11,9 +11,8 @@ type Program = {
   title: string;
   who: string;
   url: string;
-  stats: { big: string; label: string }[];
-  quote?: string;
-  quoteSource?: string;
+  stats: [{ big: string; label: string }, { big: string; label: string }];
+  note: string;
 };
 
 const PROGRAMS: Program[] = [
@@ -25,11 +24,9 @@ const PROGRAMS: Program[] = [
     url: "https://luma.com/gokm1p0y",
     stats: [
       { big: "51", label: "RSVPs" },
-      { big: "4.4/5", label: "Avg rating, 10 surveys" },
-      { big: "2", label: "New members" },
+      { big: "4.4/5", label: "Avg rating" },
     ],
-    quote: "Loved it, very insightful and enjoyed the engagement.",
-    quoteSource: "Post-event survey",
+    note: "10 surveys · 2 attendees joined GWiB",
   },
   {
     date: "Oct 9, 2026",
@@ -41,19 +38,24 @@ const PROGRAMS: Program[] = [
       { big: "35", label: "RSVPs" },
       { big: "100%", label: "Checked in" },
     ],
+    note: "With the HPE Bay Area Women's Network",
   },
   {
     date: "Nov 6, 2026",
-    kind: "Panel, co-hosted",
+    kind: "Panel",
     title: "Women of SaaS: Leading the AI-First Team",
-    who: "With Women of SaaS, at SCU",
+    who: "Panel at Santa Clara University",
     url: "https://luma.com/v6kmj9pq",
     stats: [
       { big: "135", label: "RSVPs" },
       { big: "49", label: "Checked in" },
     ],
+    note: "Co-hosted with Women of SaaS",
   },
 ];
+
+// Exact comment from the Personal Branding post-event survey
+const QUOTE = { text: "Loved it, very insightful and enjoyed the engagement.", source: "Personal Branding attendee" };
 
 const GwibPrograms = () => (
   <section className="sec" id="leadership">
@@ -68,7 +70,7 @@ const GwibPrograms = () => (
             <span><Glyph name="sqg" className="k-sqg" />{p.kind}</span>
             <span>{p.date}</span>
           </div>
-          <div>
+          <div className="prog-name">
             <h3 className="cond">{p.title}</h3>
             <span className="who">{p.who}</span>
           </div>
@@ -80,16 +82,14 @@ const GwibPrograms = () => (
               </div>
             ))}
           </div>
-          {p.quote && (
-            <blockquote>
-              &ldquo;{p.quote}&rdquo;
-              {p.quoteSource && <span className="mono">{p.quoteSource}</span>}
-            </blockquote>
-          )}
+          <p className="prog-note">{p.note}</p>
           <a className="prog-link mono" href={p.url} target="_blank" rel="noopener noreferrer">Event page on Luma &rarr;</a>
         </article>
       ))}
     </div>
+    <p className="prog-quote">
+      &ldquo;{QUOTE.text}&rdquo; <span className="mono">{QUOTE.source}</span>
+    </p>
   </section>
 );
 

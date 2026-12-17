@@ -66,7 +66,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
   -webkit-background-clip:text;background-clip:text;
   -webkit-text-fill-color:transparent;color:transparent;
 }
-.hero h1 .htri{display:inline-block;width:0.52em;height:0.52em;margin-left:0.06em;vertical-align:0.02em;overflow:visible;}
 .hero p{margin:0 0 20px;font-size:16px;color:var(--ink-2);max-width:46ch;}
 .btns{display:flex;gap:8px;flex-wrap:wrap;}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:11px 17px;text-decoration:none;font-weight:700;font-size:14px;transition:transform .2s,background .2s,color .2s;}
@@ -346,20 +345,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important;}}
 
-/* PEER REVIEW: real quotes, each tagged with the skill it vouches for */
-.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
-@media (max-width:860px){.reviews{grid-template-columns:1fr;}}
-.rev{position:relative;overflow:hidden;margin:0;padding:16px 16px 14px;display:flex;flex-direction:column;gap:12px;justify-content:space-between;min-height:180px;}
-.rev.r1{background:var(--polar);color:var(--ink);}
-.rev.r2{background:var(--ink);color:var(--moon);}
-.rev.r3{background:var(--buck);color:var(--ink);}
-.rev.r4{background:var(--coral);color:var(--ink);}
-.rev .rev-shape{position:relative;z-index:6;width:30px;height:30px;overflow:visible;}
-.rev blockquote{position:relative;z-index:6;margin:0;font-size:15px;line-height:1.45;font-weight:500;}
-.rev figcaption{position:relative;z-index:6;display:flex;flex-direction:column;gap:2px;border-top:1px solid currentColor;padding-top:8px;}
-.rev figcaption b{font-size:13.5px;}
-.rev figcaption .ctx{opacity:0.7;}
-
+/* PEER REVIEW: open pull quotes in palette colors, no boxes (boxes are for Eva's work) */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+@media (max-width:860px){.quotes{grid-template-columns:1fr;gap:18px;}}
+.pq{position:relative;margin:0;padding:0 0 0 2px;}
+.pq-mark{display:block;font-size:72px;line-height:0.6;height:30px;}
+.pq blockquote{margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.38;font-weight:700;letter-spacing:-0.01em;}
+.pq-shape{display:block;width:18px;height:18px;margin-top:12px;overflow:visible;}
+.pq.q1{color:var(--blue);}
+.pq.q2{color:#C9481F;}
+.pq.q3{color:#3C68A6;}
 /* CONTACT FORM: full-width row inside the contact block, sends via Web3Forms */
 .cform{grid-column:1/-1;position:relative;z-index:6;display:grid;gap:12px;padding-top:22px;border-top:1px solid rgba(240,238,235,0.35);}
 .cform > .mono{color:#9FB3CC;}
@@ -383,10 +378,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .cform.sent p{margin:0;font-size:15px;color:var(--moon);}
 .cform.sent .btn{justify-self:start;}
 
-/* GWIB PROGRAMS: events Eva ran as co-president, stats from Luma and surveys */
+/* GWIB PROGRAMS: equal cards; stats, note and link line up across cards */
 .programs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
 @media (max-width:860px){.programs{grid-template-columns:1fr;}}
-.prog{position:relative;overflow:hidden;padding:16px;display:flex;flex-direction:column;gap:14px;}
+.prog{position:relative;overflow:hidden;padding:16px;display:flex;flex-direction:column;gap:12px;}
 .prog > *{position:relative;z-index:6;}
 .prog.g1{background:var(--buck);color:var(--ink);}
 .prog.g2{background:var(--blue);color:var(--moon);}
@@ -396,13 +391,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .prog-top .g{width:14px;height:14px;}
 .prog.g1 .k-sqg,.prog.g3 .k-sqg{color:var(--blue);}
 .prog.g2 .k-sqg{color:var(--sky);}
-.prog h3{margin:0 0 4px;font-size:clamp(22px,2.2vw,28px);line-height:0.95;text-transform:uppercase;}
+.prog-name{flex:1;}
+.prog h3{margin:0 0 5px;font-size:clamp(21px,1.9vw,25px);line-height:0.95;text-transform:uppercase;}
 .prog .who{font-size:13px;opacity:0.85;}
-.prog-stats{display:flex;flex-wrap:wrap;gap:8px 22px;border-top:1px solid currentColor;padding-top:12px;}
-.prog-stats div{display:flex;flex-direction:column;gap:3px;}
-.prog-stats b{font-size:clamp(30px,3vw,40px);line-height:0.9;}
+.prog-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-top:1px solid currentColor;padding-top:12px;}
+.prog-stats div{display:flex;flex-direction:column;gap:4px;}
+.prog-stats b{font-size:clamp(32px,3vw,40px);line-height:0.9;}
 .prog-stats .mono{opacity:0.8;}
-.prog blockquote{margin:0;font-size:14px;line-height:1.45;font-weight:500;display:flex;flex-direction:column;gap:4px;}
-.prog blockquote .mono{opacity:0.7;}
-.prog-link{margin-top:auto;color:inherit;text-decoration:none;border-bottom:1px solid currentColor;align-self:flex-start;padding-bottom:2px;}
+.prog-note{margin:0;font-size:12.5px;font-weight:600;min-height:1.4em;}
+.prog-link{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;align-self:flex-start;padding-bottom:2px;}
 .prog-link:hover{opacity:0.7;}
+.prog-quote{margin:14px 0 0;font-size:15px;font-weight:600;color:var(--ink);}
+.prog-quote .mono{margin-left:8px;color:var(--ink-2);}
+
+/* Clickable work tile (e.g. Trifetch links to the LinkedIn post) */
+.tile .tile-link{position:absolute;inset:0;z-index:5;}
+.tile.linked{cursor:pointer;}
+.tile .tile-link:focus-visible{outline:3px solid var(--buck);outline-offset:-3px;}

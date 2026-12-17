@@ -15,6 +15,13 @@ Each entry follows this structure:
 
 <!-- Add new entries below this line, newest first -->
 
+## 2026-12-17
+
+- **Description**: Added a downloadable resume (Résumé button in Reach out and in the top menu) and removed the "Email me" button, since the contact form now sends messages straight to Eva's inbox (her email address stays visible as text). Contact form connected to Web3Forms. Trifetch work tile now links to Eva's LinkedIn post about the internship. 510(k) fact now reads "Dual-assay FDA submission work". Removed the small triangle after the hero headline. Peer review moved above the Experience block and restyled as open, colored pull quotes with the shared 360° review credit shown once. "Programs I ran" cards rebuilt with one matching layout (two headline numbers, one short note, Luma link) and the survey quote moved below the cards.
+- **Why**: Make it easy for recruiters to get the resume and reach Eva from any device, give proof behind the Trifetch work, keep claims accurate, and make the reviews and program stats easier to read
+- **Date**: 2026-12-17
+- **Files changed**: `src/components/specimen/` (`SpecimenHero.tsx`, `FactSheet.tsx`, `WorkMosaic.tsx`, `ContactSection.tsx`, `ContactForm.tsx`, `SiteNav.tsx`, `PeerReview.tsx`, `GwibPrograms.tsx`), `src/pages/Index.tsx`, `src/styles/specimen.css`, `public/Evania_Muljono_Resume.pdf` (new), `CLAUDE.md`
+
 ## 2026-12-04
 
 - **Description**: Content accuracy and credibility pass, plus new ways to reach Eva. Hero caption now uses her full name and a headshot with more natural color. Experience block (renamed from Work) now shows Trifetch AI growth internship, Lin-Zhi International and GWiB co-presidency instead of the research assistant role. Trifetch voice agent described as an integration for website conversion (not "built" or "shipped"), with the result "21 inbound leads while live". 360 review stat and quotes keep the "360° review" label for credibility and explain it in plain language. Shape key square relabeled "Execution: Launches, operations". New contact form (Web3Forms) and GitHub button. New "Programs I ran" section with Luma links, RSVPs, check-ins and survey results for three GWiB programs, and 31 new members since Eva became co-president. README rewritten as a product case study. Fact-check against source documents: corrected the Forge Tool price multiple (2.1x to 2.8x unit cost instead of "2.4x margin"), Eva's roles (product lead, GTM lead, production to R&D), and dates for OmicXHealth (Nov 2025), ProSmile (2020) and the C. elegans paper (2021).
