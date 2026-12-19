@@ -3,7 +3,7 @@ import { Glyph } from "./ShapeSprite";
 /**
  * Programs Eva ran as co-president of Graduate Women in Business (SCU).
  * Numbers come from Luma (RSVPs, check-ins) and GWiB post-event surveys. Only use real numbers.
- * Every card has the same structure so they line up: two headline stats and one short note.
+ * Every card has the same structure so they line up: RSVPs, check-in rate (checked in / RSVPs, rounded), and one short note.
  */
 type Program = {
   date: string;
@@ -24,9 +24,9 @@ const PROGRAMS: Program[] = [
     url: "https://luma.com/gokm1p0y",
     stats: [
       { big: "51", label: "RSVPs" },
-      { big: "4.4/5", label: "Avg rating" },
+      { big: "55%", label: "Checked in" },
     ],
-    note: "10 surveys · 2 attendees joined GWiB",
+    note: "28 checked in · 2 attendees joined GWiB",
   },
   {
     date: "Oct 9, 2026",
@@ -38,7 +38,7 @@ const PROGRAMS: Program[] = [
       { big: "35", label: "RSVPs" },
       { big: "100%", label: "Checked in" },
     ],
-    note: "With the HPE Bay Area Women's Network",
+    note: "35 checked in · With the HPE Bay Area Women's Network",
   },
   {
     date: "Nov 6, 2026",
@@ -48,9 +48,9 @@ const PROGRAMS: Program[] = [
     url: "https://luma.com/v6kmj9pq",
     stats: [
       { big: "135", label: "RSVPs" },
-      { big: "49", label: "Checked in" },
+      { big: "36%", label: "Checked in" },
     ],
-    note: "Co-hosted with Women of SaaS",
+    note: "49 checked in · Co-hosted with Women of SaaS",
   },
 ];
 
