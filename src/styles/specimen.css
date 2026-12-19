@@ -190,10 +190,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .t1 .tc{right:20%;top:40%;width:59px;height:51px;background:linear-gradient(160deg,var(--coral),var(--flame));}
 .t1 .td{right:44%;top:38%;width:38px;height:33px;background:var(--polar);}
 .t1 .da{right:8%;top:48%;width:45px;height:45px;background:linear-gradient(135deg,var(--buck),#FFE0AE);}
-.t1:hover .ta{transform:rotate(90deg);}
-.t1:hover .tb{transform:rotate(90deg) translateY(-10px);}
-.t1:hover .tc{transform:rotate(90deg) translateY(7px);}
-.t1:hover .td{transform:rotate(90deg);}
+.t1:hover .ta{transform:translateX(-14px) rotate(-10deg);}
+.t1:hover .tb{transform:translateY(-12px) rotate(14deg);}
+.t1:hover .tc{transform:translateY(-6px) rotate(180deg);}
+.t1:hover .td{transform:translate(-12px,8px) rotate(-30deg);}
 .t1:hover .da{transform:rotate(135deg) scale(1.15);}
 
 /* t2 Trifetch: build squares + people squiggle */
