@@ -14,7 +14,7 @@ const ShapeSprite = () => (
     <symbol id="s-tri" viewBox="0 0 24 24"><polygon points="12,2 23,22 1,22" fill="currentColor" /></symbol>
     <symbol id="s-sq" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" fill="currentColor" /></symbol>
     <symbol id="s-sqg" viewBox="0 0 24 24">
-      <image href="/shapes/squiggle.png" x="0" y="5.7" width="24" height="12.6" preserveAspectRatio="xMidYMid meet" />
+      <image href="/shapes/squiggle.png" x="0" y="7.8" width="24" height="8.4" preserveAspectRatio="xMidYMid meet" />
     </symbol>
 
     <defs>
@@ -67,7 +67,7 @@ const ShapeSprite = () => (
       </g>
     </symbol>
     <symbol id="s-sqg3" viewBox="0 0 24 24">
-      <image href="/shapes/squiggle.png" x="0" y="5.7" width="24" height="12.6" preserveAspectRatio="xMidYMid meet" />
+      <image href="/shapes/squiggle.png" x="0" y="7.8" width="24" height="8.4" preserveAspectRatio="xMidYMid meet" />
     </symbol>
   </svg>
 );

@@ -15,6 +15,13 @@ Each entry follows this structure:
 
 <!-- Add new entries below this line, newest first -->
 
+## 2026-12-19 (Round 3)
+
+- **Description**: Swapped the people squiggle image for Eva's new blue watercolor brushstroke squiggle (`public/shapes/squiggle.png`) and adjusted its proportions in the icon set and the hero.
+- **Why**: Eva preferred the watercolor brushstroke version
+- **Date**: 2026-12-19
+- **Files changed**: `public/shapes/squiggle.png`, `src/components/specimen/ShapeSprite.tsx`, `src/styles/specimen.css`
+
 ## 2026-12-19 (Round 2)
 
 - **Description**: Replaced the people squiggle everywhere it appears as an icon (shape key, experience rows, tags, peer review, contact team shapes and the hero's floating squiggle) with Eva's textured periwinkle squiggle, cut out of its background and saved as `public/shapes/squiggle.png`.
