@@ -167,7 +167,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .dia{transform:rotate(45deg);}
 /* 3D facets on the art shapes, matching the textured shape key icons */
 .art > .tri::before,.art > .dia::before,.art > .sa::before,.art > .sb::before,.art > .sc::before{content:"";position:absolute;inset:0;pointer-events:none;}
-.art > .tri::before{background:linear-gradient(90deg,rgba(255,255,255,.30) 0 50%,rgba(0,0,0,.24) 50% 100%);}
+.art > .tri::before{background:rgba(255,255,255,.30);}
+/* shadow face: ridge runs from the apex to ~61% of the base, like the hero pyramids */
+.art > .tri::after{content:"";position:absolute;inset:0;pointer-events:none;background:rgba(0,0,0,.24);clip-path:polygon(50% 0,61% 100%,100% 100%);}
 .art > .dia::before{background:conic-gradient(from 45deg,rgba(0,0,0,.10) 0 25%,rgba(0,0,0,.28) 0 50%,rgba(255,255,255,.10) 0 75%,rgba(255,255,255,.34) 0);}
 .art > .sa::before,.art > .sb::before,.art > .sc::before{background:linear-gradient(135deg,rgba(255,255,255,.38),rgba(255,255,255,0) 55%),linear-gradient(315deg,rgba(0,0,0,.30),rgba(0,0,0,0) 55%);box-shadow:inset 3px 3px 0 rgba(255,255,255,.22),inset -3px -3px 0 rgba(0,0,0,.18);}
 .art > img.sqg{position:absolute;display:block;}
