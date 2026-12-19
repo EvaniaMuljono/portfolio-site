@@ -15,6 +15,20 @@ Each entry follows this structure:
 
 <!-- Add new entries below this line, newest first -->
 
+## 2026-12-19 (Round 2)
+
+- **Description**: Replaced the people squiggle everywhere it appears as an icon (shape key, experience rows, tags, peer review, contact team shapes and the hero's floating squiggle) with Eva's textured periwinkle squiggle, cut out of its background and saved as `public/shapes/squiggle.png`.
+- **Why**: Eva preferred this hand-textured squiggle over the drawn one
+- **Date**: 2026-12-19
+- **Files changed**: `public/shapes/squiggle.png` (new), `src/components/specimen/ShapeSprite.tsx`, `src/components/specimen/SpecimenHero.tsx`, `src/styles/specimen.css`
+
+## 2026-12-19
+
+- **Description**: "Programs I ran" cards now show the same two numbers for every event: RSVPs and check-in rate (Personal Branding 51 RSVPs, 55% checked in; HPE 35, 100%; Women of SaaS 135, 36%), with the check-in count in the short line below. Removed the workshop rating.
+- **Why**: The stats were inconsistent across cards; one comparable metric per event is easier to read
+- **Date**: 2026-12-19
+- **Files changed**: `src/components/specimen/GwibPrograms.tsx`
+
 ## 2026-12-17
 
 - **Description**: Added a downloadable resume (Résumé button in Reach out and in the top menu) and removed the "Email me" button, since the contact form now sends messages straight to Eva's inbox (her email address stays visible as text). Contact form connected to Web3Forms. Trifetch work tile now links to Eva's LinkedIn post about the internship. 510(k) fact now reads "Dual-assay FDA submission work". Removed the small triangle after the hero headline. Peer review moved above the Experience block and restyled as open, colored pull quotes with the shared 360° review credit shown once. "Programs I ran" cards rebuilt with one matching layout (two headline numbers, one short note, Luma link) and the survey quote moved below the cards.

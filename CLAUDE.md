@@ -75,6 +75,5 @@ npm run lint      # ESLint
 - Never add a "Co-Authored-By" line in commit messages. Just describe the change.
 
 ## Changelog Rule
-- After every code change, always ask the user if they want to add an entry to `CHANGELOG.md`
-- When the user asks to push changes to GitHub, ask them to add a changelog entry before pushing
+- After every code change, always add an entry to `CHANGELOG.md` (Eva's standing instruction, Dec 2026: no need to ask)
 - Changelog entries must include: **Description** (what changed), **Why** (reason), **Date**, and **Files changed**

@@ -4,7 +4,8 @@ import type { CSSProperties } from "react";
  * Shared SVG shapes, gradients and grain filters for the whole page.
  * Render once at the top of the page; everything else references these by id.
  *
- * Flat icons:     #s-dia  #s-tri  #s-sq  #s-sqg   (take their color from CSS `color`)
+ * Flat icons:     #s-dia  #s-tri  #s-sq  (take their color from CSS `color`)
+ * People squiggle: #s-sqg and #s-sqg3 both show /public/shapes/squiggle.png (Eva's textured squiggle)
  * Textured icons: #s-dia3 #s-tri3 #s-sq3 #s-sqg3 (grainy, shaded, hand-cut edges)
  */
 const ShapeSprite = () => (
@@ -13,7 +14,7 @@ const ShapeSprite = () => (
     <symbol id="s-tri" viewBox="0 0 24 24"><polygon points="12,2 23,22 1,22" fill="currentColor" /></symbol>
     <symbol id="s-sq" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" fill="currentColor" /></symbol>
     <symbol id="s-sqg" viewBox="0 0 24 24">
-      <path d="M1.5 12 C 4 5, 7 5, 9 12 S 14 19, 16 12 S 20.5 5, 22.5 11" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" />
+      <image href="/shapes/squiggle.png" x="0" y="5.7" width="24" height="12.6" preserveAspectRatio="xMidYMid meet" />
     </symbol>
 
     <defs>
@@ -66,9 +67,7 @@ const ShapeSprite = () => (
       </g>
     </symbol>
     <symbol id="s-sqg3" viewBox="0 0 24 24">
-      <g filter="url(#rough)">
-        <path d="M1.8 12.4 C 4.2 5.2, 7.1 5.4, 9.1 12 S 13.8 19.1, 16.1 12.2 S 20.4 5.1, 22.4 10.8" fill="none" stroke="url(#tubeS)" strokeWidth="3.8" strokeLinecap="round" />
-      </g>
+      <image href="/shapes/squiggle.png" x="0" y="5.7" width="24" height="12.6" preserveAspectRatio="xMidYMid meet" />
     </symbol>
   </svg>
 );

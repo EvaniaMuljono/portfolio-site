@@ -87,7 +87,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .f-dia{left:-15px;top:-15px;width:40px;height:40px;animation:driftA 7.4s ease-in-out infinite;}
 .f-tri{left:-19px;bottom:13%;width:46px;height:46px;animation:driftB 9.2s ease-in-out -2s infinite;}
 .f-sq{right:-13px;bottom:-13px;width:36px;height:36px;animation:driftA 8.6s ease-in-out -4.5s infinite reverse;}
-.f-sqg{right:11%;top:-22px;width:90px;height:30px;animation:driftB 10.4s ease-in-out -3s infinite;}
+.f-sqg{right:11%;top:-26px;width:84px;height:auto;animation:driftB 10.4s ease-in-out -3s infinite;}
 .caption{display:flex;justify-content:space-between;gap:12px;margin:24px 0 0 auto;max-width:344px;color:var(--ink-2);}
 @media (max-width:860px){.caption{margin:24px auto 0;max-width:294px;}}
 
