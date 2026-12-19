@@ -14,7 +14,7 @@ const ShapeSprite = () => (
     <symbol id="s-tri" viewBox="0 0 24 24"><polygon points="12,2 23,22 1,22" fill="currentColor" /></symbol>
     <symbol id="s-sq" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" fill="currentColor" /></symbol>
     <symbol id="s-sqg" viewBox="0 0 24 24">
-      <image href="/shapes/squiggle.png" x="0" y="7.8" width="24" height="8.4" preserveAspectRatio="xMidYMid meet" />
+      <image href="/shapes/squiggle.png" x="0" y="8.24" width="24" height="7.52" preserveAspectRatio="xMidYMid meet" />
     </symbol>
 
     <defs>
@@ -67,15 +67,18 @@ const ShapeSprite = () => (
       </g>
     </symbol>
     <symbol id="s-sqg3" viewBox="0 0 24 24">
-      <image href="/shapes/squiggle.png" x="0" y="7.8" width="24" height="8.4" preserveAspectRatio="xMidYMid meet" />
+      <image href="/shapes/squiggle.png" x="0" y="8.24" width="24" height="7.52" preserveAspectRatio="xMidYMid meet" />
     </symbol>
   </svg>
 );
 
 /** One small icon from the sprite. `name` is the symbol id without "s-". */
+// Flat names ("dia", "tri", "sq", "sqg") always render the 3D version so every icon matches the shape key.
+const THREE_D: Record<string, string> = { dia: "dia3", tri: "tri3", sq: "sq3", sqg: "sqg3" };
+
 export const Glyph = ({ name, className = "", style }: { name: string; className?: string; style?: CSSProperties }) => (
   <svg className={`g ${className}`.trim()} style={style} aria-hidden="true">
-    <use href={`#s-${name}`} />
+    <use href={`#s-${THREE_D[name] ?? name}`} />
   </svg>
 );
 

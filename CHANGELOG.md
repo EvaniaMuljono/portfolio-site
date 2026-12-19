@@ -15,6 +15,13 @@ Each entry follows this structure:
 
 <!-- Add new entries below this line, newest first -->
 
+## 2026-12-19 (Round 4)
+
+- **Description**: All shapes now use the 3D look of the shape key. Small icons in Experience, the fact sheet, the career timeline and the GWiB cards switched from flat to the textured, shaded versions. The art shapes in the Selected work and Research tiles got light and dark facets (triangles split into two faces, diamonds into four, squares beveled). The people squiggle is now Eva's wavy periwinkle watercolor brushstroke, used for the icon and in the work tile art.
+- **Why**: Flat shapes below the shape key didn't match its 3D look; Eva preferred the new brushstroke squiggle
+- **Date**: 2026-12-19
+- **Files changed**: `public/shapes/squiggle.png`, `src/components/specimen/ShapeSprite.tsx`, `src/components/specimen/WorkMosaic.tsx`, `src/styles/specimen.css`
+
 ## 2026-12-19 (Round 3)
 
 - **Description**: Swapped the people squiggle image for Eva's new blue watercolor brushstroke squiggle (`public/shapes/squiggle.png`) and adjusted its proportions in the icon set and the hero.

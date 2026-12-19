@@ -47,14 +47,7 @@ const TILES: Tile[] = [
     link: { href: "https://www.linkedin.com/feed/update/urn:li:activity:7501361331619569664/", label: "LinkedIn post" },
     art: (
       <>
-        <svg className="sqg" viewBox="0 0 300 120">
-          <defs>
-            <linearGradient id="sqgA" x1="0" x2="1">
-              <stop offset="0" stopColor="#7F9BDB" /><stop offset=".55" stopColor="#E99BBE" /><stop offset="1" stopColor="#FD8973" />
-            </linearGradient>
-          </defs>
-          <path d="M0 60 C 25 5, 50 5, 75 60 S 125 115, 150 60 S 200 5, 225 60 S 275 115, 300 60" fill="none" stroke="url(#sqgA)" strokeWidth="20" strokeLinecap="round" />
-        </svg>
+        <img className="sqg" src="/shapes/squiggle.png" alt="" />
         <div className="sa" /><div className="sb" /><div className="sc" />
       </>
     ),
@@ -75,9 +68,7 @@ const TILES: Tile[] = [
     art: (
       <>
         <div className="tri ta" /><div className="tri tb" /><div className="tri tc" />
-        <svg className="sqg" viewBox="0 0 120 30">
-          <path d="M2 15 C 14 2, 26 2, 36 15 S 58 28, 70 15 S 94 2, 118 14" fill="none" stroke="#003A6C" strokeWidth="6" strokeLinecap="round" />
-        </svg>
+        <img className="sqg" src="/shapes/squiggle.png" alt="" />
       </>
     ),
   },
@@ -116,9 +107,7 @@ const TILES: Tile[] = [
     art: (
       <>
         <div className="tri ta" /><div className="tri tb" /><div className="sa" />
-        <svg className="sqg" viewBox="0 0 120 30">
-          <path d="M2 15 C 14 2, 26 2, 36 15 S 58 28, 70 15 S 94 2, 118 14" fill="none" stroke="#FFBF65" strokeWidth="6" strokeLinecap="round" />
-        </svg>
+        <img className="sqg" src="/shapes/squiggle.png" alt="" />
       </>
     ),
   },
