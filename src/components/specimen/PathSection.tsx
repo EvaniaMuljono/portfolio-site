@@ -37,8 +37,9 @@ const PathSection = () => {
       const vh = window.innerHeight;
       let p = (vh - rect.top) / (vh + rect.height);
       p = Math.min(1, Math.max(0, (p - 0.15) / 0.6));
-      const startA = 30;
-      const startB = pathLen - textLen - 60;
+      // The text is longer than the ribbon: it starts shifted left (end of the path in view) and slides right as the visitor scrolls down
+      const startA = pathLen - textLen - 60;
+      const startB = 30;
       tp.setAttribute("startOffset", String(startA + (startB - startA) * p));
     };
     const onScroll = () => {
