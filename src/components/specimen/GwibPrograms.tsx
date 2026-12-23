@@ -67,7 +67,7 @@ const GwibPrograms = () => (
       {PROGRAMS.map((p, i) => (
         <article className={`prog g${i + 1} grainy`} key={p.title}>
           <div className="prog-top mono">
-            <span><Glyph name="sqg" className="k-sqg" />{p.kind}</span>
+            <span><Glyph name="sqg" className="k-sqg" /><Glyph name="sq" className="k-sq" />{p.kind}</span>
             <span>{p.date}</span>
           </div>
           <div className="prog-name">

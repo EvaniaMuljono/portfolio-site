@@ -4,7 +4,7 @@ import { Glyph } from "./ShapeSprite";
 const ROLES = [
   { shapes: ["sq", "sqg"], name: "Trifetch AI", what: "Growth Intern", years: "Summer 2026" },
   { shapes: ["dia", "sq"], name: "Lin-Zhi International", what: "Production to Development Associate, R&D", years: "2022 to 2025" },
-  { shapes: ["sqg"], name: "Graduate Women in Business", what: "Co-President, SCU", years: "2026 to now" },
+  { shapes: ["sqg", "sq"], name: "Graduate Women in Business", what: "Co-President, SCU", years: "2026 to now" },
 ];
 
 const EDUCATION = [
