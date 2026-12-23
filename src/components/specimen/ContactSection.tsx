@@ -18,12 +18,14 @@ const ContactSection = () => (
       <div className="addr mono">evania.muljono8@gmail.com</div>
     </div>
     <div className="team-wrap">
-      <div className="team" role="img" aria-label="Four skill shapes and one empty slot for your team">
+      <div className="team" role="img" aria-label="Four skill shapes, then all four together for your team">
         <div className="cell"><Glyph name="dia3" /></div>
         <div className="cell"><Glyph name="tri3" /></div>
         <div className="cell"><Glyph name="sq3" /></div>
         <div className="cell"><Glyph name="sqg3" /></div>
-        <div className="cell empty" />
+        <div className="cell all">
+          <Glyph name="dia3" /><Glyph name="tri3" /><Glyph name="sq3" /><Glyph name="sqg3" />
+        </div>
       </div>
       <div className="team-cap mono"><span>What I bring</span><span>Your team</span></div>
     </div>

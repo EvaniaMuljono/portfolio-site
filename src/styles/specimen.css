@@ -346,6 +346,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .team .cell{min-width:0;aspect-ratio:1;background:var(--moon);display:grid;place-items:center;}
 .team .cell .g{width:54%;height:auto;aspect-ratio:1;overflow:visible;}
 .team .cell.empty{background:transparent;border:2px dashed var(--buck);}
+/* "Your team": every skill together, in a 2x2 cluster */
+.team .cell.all{grid-template-columns:1fr 1fr;gap:6%;padding:14%;outline:2px solid var(--buck);outline-offset:-2px;}
+.team .cell.all .g{width:100%;}
 .team-cap{display:flex;justify-content:space-between;margin-top:8px;color:#9FB3CC;}
 .contact .k-sqg{color:var(--blue);}
 

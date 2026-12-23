@@ -119,7 +119,7 @@ const PathSection = () => {
           ))}
           <div className="step next">
             <span className="yr mono">Next</span>
-            <span className="gs"><span className="slot" /></span>
+            <span className="gs">{["dia", "tri", "sq", "sqg"].map((sh) => <Glyph key={sh} name={sh} className={`k-${sh}`} />)}</span>
             <b>Your team</b>
             <span className="d">Product + strategy</span>
           </div>
