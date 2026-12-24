@@ -26,9 +26,17 @@ const PathSection = () => {
     if (!sec || !path || !text || !tp) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    let pathLen = 0, textLen = 0, ticking = false;
+    // endLen: how far along the ribbon the text should finish. The ribbon runs off the right edge,
+    // so stop where it is still on screen (x = 1290 of the 1400-wide drawing) and "Next: your team" stays readable.
+    let endLen = 0, textLen = 0, ticking = false;
     const measure = () => {
-      pathLen = path.getTotalLength();
+      const total = path.getTotalLength();
+      let lo = 0, hi = total;
+      for (let i = 0; i < 30; i++) {
+        const mid = (lo + hi) / 2;
+        if (path.getPointAtLength(mid).x < 1290) lo = mid; else hi = mid;
+      }
+      endLen = lo;
       textLen = text.getComputedTextLength();
     };
     const update = () => {
@@ -38,7 +46,7 @@ const PathSection = () => {
       let p = (vh - rect.top) / (vh + rect.height);
       p = Math.min(1, Math.max(0, (p - 0.15) / 0.6));
       const startA = 30;
-      const startB = pathLen - textLen - 60;
+      const startB = endLen - textLen;
       tp.setAttribute("startOffset", String(startA + (startB - startA) * p));
     };
     const onScroll = () => {
