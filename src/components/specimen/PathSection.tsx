@@ -41,10 +41,11 @@ const PathSection = () => {
     };
     const update = () => {
       ticking = false;
-      const rect = sec.getBoundingClientRect();
+      // Progress follows the ribbon itself: starts as it comes up from the bottom of the screen,
+      // finishes ("Next: your team" in view) by the time the ribbon reaches the top 10% of the screen.
+      const rect = (path.ownerSVGElement ?? sec).getBoundingClientRect();
       const vh = window.innerHeight;
-      let p = (vh - rect.top) / (vh + rect.height);
-      p = Math.min(1, Math.max(0, (p - 0.15) / 0.6));
+      const p = Math.min(1, Math.max(0, (vh - rect.top) / (vh * 0.9)));
       const startA = 30;
       const startB = endLen - textLen;
       tp.setAttribute("startOffset", String(startA + (startB - startA) * p));
