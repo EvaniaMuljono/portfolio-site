@@ -7,7 +7,7 @@ const FACTS: { shape: string; shapeStyle?: CSSProperties; source: string; big: s
   { shape: "dia", shapeStyle: { color: "var(--ink)" }, source: "200 / 300 ng/mL", big: "Dual-assay CLIA", label: "Fully validated" },
   { shape: "sq", source: "Trifetch · 2026", big: "Launched", label: "AI voice agent on site, for conversion" },
   { shape: "sqg", source: "GWiB · 2026", big: "31", label: "New members since I became co-president" },
-  { shape: "tri", source: "SCU Leavey · ’27", big: "3.86", label: "STEM MBA GPA" },
+  { shape: "tri", source: "SCU Leavey · ’27", big: "3.87", label: "STEM MBA GPA" },
   { shape: "sqg", source: "Fluent", big: "EN / ID", label: "English, Bahasa Indonesia" },
 ];
 
@@ -27,7 +27,6 @@ const FactSheet = () => (
         </div>
       ))}
     </div>
-    <div className="facts-foot mono"><span>Ciocca Center grad advisor</span></div>
   </section>
 );
 
