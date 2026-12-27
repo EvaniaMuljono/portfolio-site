@@ -143,6 +143,10 @@ const PathSection = () => {
             <div className="ph"><img src="/photos/boba-pitch.jpg" alt="Eva pitching Chewsy at the Ciocca Center Pitch Lab" loading="lazy" style={{ objectPosition: "center 35%" }} /></div>
             <figcaption className="mono">Fig. 5 · Pitching Chewsy at the SCU Ciocca Center Pitch Lab</figcaption>
           </figure>
+          <figure className="fig">
+            <div className="ph"><img src="/photos/gwib-board.jpg" alt="Eva with the GWiB board" loading="lazy" style={{ objectPosition: "center 45%" }} /></div>
+            <figcaption className="mono">Fig. 6 · The GWiB board, 2026</figcaption>
+          </figure>
         </div>
       </div>
     </section>
