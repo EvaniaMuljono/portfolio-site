@@ -9,7 +9,7 @@ const ContactSection = () => (
     </figure>
     <div>
       <h2 className="cond">Reach<br /><em>out.</em></h2>
-      <p>Biotech product and strategy roles, or a project you want help with. Bay Area.</p>
+      <p>Summer 2027 internships in biotech product and strategy, with an eye to full-time after I graduate. Bay Area.</p>
       <div className="btns">
         <a className="btn solid" href="/Evania_Muljono_Resume.pdf" download="Evania_Muljono_Resume.pdf">Résumé &darr;</a>
         <a className="btn line" href="https://www.linkedin.com/in/evania-muljono" target="_blank" rel="noopener noreferrer">LinkedIn</a>
