@@ -80,7 +80,7 @@ const PathSection = () => {
           </div>
           <div className="vision">
             <p>I started in the lab, where you ask why before assuming anything. Then I wanted to know how a discovery actually reaches people, so I moved into business to give the science more reach.</p>
-            <p className="last">Accelerating how the right products reach the right patients.</p>
+            <p className="last">Turning lab discoveries into products patients can use.</p>
           </div>
         </div>
       </div>
