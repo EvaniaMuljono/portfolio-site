@@ -42,9 +42,9 @@ const PROGRAMS: Program[] = [
   },
   {
     date: "Nov 6, 2026",
-    kind: "Panel",
+    kind: "Keynote + panel",
     title: "Women of SaaS: Leading the AI-First Team",
-    who: "Panel at Santa Clara University",
+    who: "GWiB x Women of SaaS, Santa Clara University",
     url: "https://luma.com/v6kmj9pq",
     stats: [
       { big: "135", label: "RSVPs" },
@@ -58,7 +58,7 @@ const PROGRAMS: Program[] = [
 const PHOTOS = [
   { src: "/photos/personal-branding.jpg", alt: "Eva opening the Personal Branding workshop with Jeanel Carlson", caption: "Fig. 1 · Opening the Personal Branding workshop with Jeanel Carlson" },
   { src: "/photos/hpe-tour.jpg", alt: "GWiB members and HPE guest speakers at the HPE Customer Innovation Center", caption: "Fig. 2 · HPE Campus Tour with the HPE Bay Area Women's Network" },
-  { src: "/photos/women-of-saas.jpg", alt: "Eva opening the Women of SaaS event", caption: "Fig. 3 · Opening the Women of SaaS panel" },
+  { src: "/photos/women-of-saas.jpg", alt: "Eva opening the GWiB and Women of SaaS keynote and panel", caption: "Fig. 3 · Opening the GWiB x Women of SaaS keynote and panel" },
 ];
 
 // Exact comment from the Personal Branding post-event survey
