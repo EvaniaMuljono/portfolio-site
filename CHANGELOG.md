@@ -15,6 +15,13 @@ Each entry follows this structure:
 
 <!-- Add new entries below this line, newest first -->
 
+## 2026-12-26 (Round 4)
+
+- **Description**: The public-repo sync now uses `actions/checkout@v5` instead of `@v4`.
+- **Why**: GitHub warned that `@v4` runs on Node.js 20, which is being retired on its runners; `@v5` runs on Node.js 24
+- **Date**: 2026-12-26
+- **Files changed**: `.github/workflows/sync-public.yml`, `CHANGELOG.md`
+
 ## 2026-12-26 (Round 3)
 
 - **Description**: Added a GitHub Action that copies this private repo's `main` branch to the public `portfolio-site` repo after every push, so changes are made and pushed once. Private files (the master resume .docx) and the workflow itself are left out. Documented the two-repo setup in `CLAUDE.md`.
