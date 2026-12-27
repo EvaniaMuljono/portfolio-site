@@ -54,6 +54,13 @@ const PROGRAMS: Program[] = [
   },
 ];
 
+// Photos sit under the cards in the same order: board, HPE, Women of SaaS
+const PHOTOS = [
+  { src: "/photos/gwib-board.jpg", alt: "Eva with the GWiB board", caption: "Fig. 1 · The GWiB board, 2026" },
+  { src: "/photos/hpe-tour.jpg", alt: "GWiB members and HPE guest speakers at the HPE Customer Innovation Center", caption: "Fig. 2 · HPE Campus Tour with the HPE Bay Area Women's Network" },
+  { src: "/photos/women-of-saas.jpg", alt: "Eva opening the Women of SaaS event", caption: "Fig. 3 · Opening the Women of SaaS panel" },
+];
+
 // Exact comment from the Personal Branding post-event survey
 const QUOTE = { text: "Loved it, very insightful and enjoyed the engagement.", source: "Personal Branding attendee" };
 
@@ -85,6 +92,14 @@ const GwibPrograms = () => (
           <p className="prog-note">{p.note}</p>
           <a className="prog-link mono" href={p.url} target="_blank" rel="noopener noreferrer">Event page on Luma &rarr;</a>
         </article>
+      ))}
+    </div>
+    <div className="prog-figs">
+      {PHOTOS.map((f) => (
+        <figure className="fig" key={f.src}>
+          <div className="ph"><img src={f.src} alt={f.alt} loading="lazy" /></div>
+          <figcaption className="mono">{f.caption}</figcaption>
+        </figure>
       ))}
     </div>
     <p className="prog-quote">
