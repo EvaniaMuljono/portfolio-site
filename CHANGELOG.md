@@ -15,6 +15,13 @@ Each entry follows this structure:
 
 <!-- Add new entries below this line, newest first -->
 
+## 2026-12-26 (Round 3)
+
+- **Description**: Added a GitHub Action that copies this private repo's `main` branch to the public `portfolio-site` repo after every push, so changes are made and pushed once. Private files (the master resume .docx) and the workflow itself are left out. Documented the two-repo setup in `CLAUDE.md`.
+- **Why**: Every change had to be made and pushed twice, and the copies could drift apart
+- **Date**: 2026-12-26
+- **Files changed**: `.github/workflows/sync-public.yml` (new), `CLAUDE.md`, `CHANGELOG.md`
+
 ## 2026-12-26 (Round 2)
 
 - **Description**: Added a pre-push safeguard: pushing is blocked when the commits being pushed change files but none of them update `CHANGELOG.md`. Empty commits (like "Trigger Vercel build") still go through. Installed in `.git/hooks/pre-push`, with a tracked copy in `scripts/pre-push` and install steps in `CLAUDE.md`.

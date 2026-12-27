@@ -71,6 +71,10 @@ npm run lint      # ESLint
 - shadcn/ui components live in `src/components/ui/` — do not hand-edit these
 - PDFs and project covers are in `public/`
 
+## Two Repos
+- `EvaniaMuljono/portfolio` (private, this repo): where all work happens; Vercel deploys evaniamuljono.com from `main`
+- `EvaniaMuljono/portfolio-site` (public showcase): never edit it directly. `.github/workflows/sync-public.yml` copies `main` there after every push, leaving out private files (the master resume .docx). Needs the `PUBLIC_REPO_TOKEN` secret
+
 ## Commit Rule
 - Never add a "Co-Authored-By" line in commit messages. Just describe the change.
 
