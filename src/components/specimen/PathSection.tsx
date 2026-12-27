@@ -140,12 +140,8 @@ const PathSection = () => {
             <figcaption className="mono">Fig. 4 · The Lin-Zhi International team, 2025</figcaption>
           </figure>
           <figure className="fig">
-            <div className="ph"><img src="/photos/idea-lab.jpg" alt="Eva and her team presenting CampusConnect at the Bronco Ventures Idea Lab" loading="lazy" /></div>
-            <figcaption className="mono">Fig. 5 · Pitching CampusConnect at the Bronco Ventures Idea Lab, SCU</figcaption>
-          </figure>
-          <figure className="fig">
-            <div className="ph"><img src="/photos/boba-pitch.jpg" alt="Eva pitching her gut-healthy boba concept" loading="lazy" style={{ objectPosition: "center 35%" }} /></div>
-            <figcaption className="mono">Fig. 6 · Pitching my gut-healthy boba concept, SCU</figcaption>
+            <div className="ph"><img src="/photos/boba-pitch.jpg" alt="Eva pitching Chewsy at the Ciocca Center Pitch Lab" loading="lazy" style={{ objectPosition: "center 35%" }} /></div>
+            <figcaption className="mono">Fig. 5 · Pitching Chewsy at the SCU Ciocca Center Pitch Lab</figcaption>
           </figure>
         </div>
       </div>
