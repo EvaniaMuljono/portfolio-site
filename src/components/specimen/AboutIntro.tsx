@@ -3,6 +3,7 @@ import { Glyph } from "./ShapeSprite";
 // About: experience (work + leadership) and education, one line each. The headshot is in the hero.
 const ROLES = [
   { shapes: ["sq", "sqg"], name: "Trifetch AI", what: "Growth Intern", years: "Summer 2026" },
+  { shapes: ["tri"], name: "Leavey School of Business", what: "Research Assistant to Prof. Michael Santoro", years: "2025 to 2026" },
   { shapes: ["dia", "sq"], name: "Lin-Zhi International", what: "Production to Development Associate, R&D", years: "2022 to 2025" },
   { shapes: ["sqg", "sq"], name: "Graduate Women in Business", what: "Co-President, SCU", years: "2026 to now" },
 ];
