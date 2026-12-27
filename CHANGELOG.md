@@ -15,6 +15,27 @@ Each entry follows this structure:
 
 <!-- Add new entries below this line, newest first -->
 
+## 2026-12-26
+
+- **Description**: Experience adds Research Assistant to Prof. Michael Santoro at the Leavey School of Business (Sep 2025 to Apr 2026, strategy triangle). Path adds a two-sentence vision story ("I started in the lab...") and a clearer vision line: "Turning lab discoveries into products patients can use." Contact line now reads "Summer 2027 internships in biotech product and strategy, with an eye to full-time after I graduate. Bay Area." New photo row under the "Programs I ran" cards, one per event in card order: Personal Branding workshop with Jeanel Carlson (cropped above Eva's script), HPE Campus Tour (zoomed in on the group) and the GWiB x Women of SaaS event. The Women of SaaS card is relabeled "Keynote + panel" with "GWiB x Women of SaaS, Santa Clara University" under the title, since it was a joint event with a keynote and a panel. Path photos are now Fig. 4 Lin-Zhi team, Fig. 5 Pitching Chewsy (Eva's gut-healthy boba alternative) at the SCU Ciocca Center Pitch Lab, 2026, and Fig. 6 the GWiB board; the CampusConnect photo was removed.
+- **Why**: The RA role was missing from the new site, recruiters need the "why" behind the move from lab to business, Eva's goal is a summer internship that converts to full-time, and real event photos show leadership better than words
+- **Date**: 2026-12-26
+- **Files changed**: `src/components/specimen/AboutIntro.tsx`, `src/components/specimen/PathSection.tsx`, `src/components/specimen/ContactSection.tsx`, `src/components/specimen/GwibPrograms.tsx`, `src/styles/specimen.css`, `public/photos/` (new: `personal-branding.jpg`, `hpe-tour.jpg`, `women-of-saas.jpg`, `gwib-board.jpg`, `boba-pitch.jpg`)
+
+## 2026-12-23
+
+- **Description**: Removed the Values section from the page (`ValuesSection.tsx` kept but not rendered). GPA updated to 3.87. Removed the "Ciocca Center grad advisor" line under the fact sheet. Fact sheet: 510(k) now reads "Dual-assay FDA 510(k) prep, pre-submission", and the "10/10 respect score" tile is replaced by "31 new members since I became co-president" (GWiB). GWiB rows (Experience and all three program cards) show the Execution square next to the People squiggle. "Your team" now shows all four skill shapes, both in the contact row (2x2 cluster with a gold outline) and in the career timeline's Next step. Path ribbon: the scroll text now ends where the ribbon is still on screen, so "Next: your team" is readable, and it finishes its travel by the time the ribbon nears the top of the screen (scroll direction unchanged after a brief test of the reverse).
+- **Why**: Values were generic and the page was long; keep facts current and accurate (the 510(k) was not submitted before Eva left); GWiB work is execution as much as people work; the end of the ribbon text was cut off and moved too slowly
+- **Date**: 2026-12-23
+- **Files changed**: `src/pages/Index.tsx`, `src/components/specimen/FactSheet.tsx`, `src/components/specimen/AboutIntro.tsx`, `src/components/specimen/GwibPrograms.tsx`, `src/components/specimen/ContactSection.tsx`, `src/components/specimen/PathSection.tsx`, `src/styles/specimen.css`
+
+## 2026-12-19 (Round 5)
+
+- **Description**: People squiggle (`public/shapes/squiggle.png`) is back to the original tube squiggle path, redrawn with flat two-face shading and grain to match the pyramids. Work tile pyramids now split light and shadow along a slanted ridge (apex to about 61% of the base) instead of a 50/50 vertical split. OmicXHealth tile: each shape now has its own hover movement.
+- **Why**: Eva preferred the original squiggle in the site's grainy, faceted style; the 50/50 split didn't read as a shadow; the OmicXHealth shapes all moved the same way
+- **Date**: 2026-12-19
+- **Files changed**: `public/shapes/squiggle.png`, `src/styles/specimen.css`
+
 ## 2026-12-19 (Round 4)
 
 - **Description**: All shapes now use the 3D look of the shape key. Small icons in Experience, the fact sheet, the career timeline and the GWiB cards switched from flat to the textured, shaded versions. The art shapes in the Selected work and Research tiles got light and dark facets (triangles split into two faces, diamonds into four, squares beveled). The people squiggle is now Eva's wavy periwinkle watercolor brushstroke, used for the icon and in the work tile art.
