@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# Changelog safeguard (Eva's rule, Dec 2026): every pushed code change needs a CHANGELOG.md entry.
+# Blocks the push if the commits being pushed change any file but none of them touch CHANGELOG.md.
+# Emergency override: git push --no-verify
+zero=$(git hash-object --stdin </dev/null | tr '0-9a-f' '0')
+status=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue            # deleting a branch
+  if [ "$remote_sha" = "$zero" ]; then
+    range=$(git rev-list "$local_sha" --not --remotes)  # new branch: commits not on the remote yet
+  else
+    if git cat-file -e "$remote_sha^{commit}" 2>/dev/null; then
+      range=$(git rev-list "$remote_sha..$local_sha")
+    else
+      range=$(git rev-list "$local_sha" --not --remotes)
+    fi
+  fi
+  [ -z "$range" ] && continue
+  changed=$(for c in $range; do git diff-tree --no-commit-id --name-only -r "$c"; done | sort -u)
+  [ -z "$changed" ] && continue                      # only empty commits (e.g. "Trigger Vercel build")
+  if ! printf '%s\n' "$changed" | grep -qx 'CHANGELOG.md'; then
+    echo ""
+    echo "Push blocked: these commits change files but CHANGELOG.md has no new entry."
+    echo "Changed files:"; printf '  %s\n' $changed
+    echo ""
+    echo "Add an entry to CHANGELOG.md (Description, Why, Date, Files changed), commit it, then push again."
+    echo "(Override only if you must: git push --no-verify)"
+    status=1
+  fi
+done
+exit $status

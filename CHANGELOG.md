@@ -15,6 +15,13 @@ Each entry follows this structure:
 
 <!-- Add new entries below this line, newest first -->
 
+## 2026-12-26 (Round 2)
+
+- **Description**: Added a pre-push safeguard: pushing is blocked when the commits being pushed change files but none of them update `CHANGELOG.md`. Empty commits (like "Trigger Vercel build") still go through. Installed in `.git/hooks/pre-push`, with a tracked copy in `scripts/pre-push` and install steps in `CLAUDE.md`.
+- **Why**: Changes from Dec 19 to 26 were pushed without changelog entries; Eva asked for a check on every push
+- **Date**: 2026-12-26
+- **Files changed**: `scripts/pre-push` (new), `CLAUDE.md`, `CHANGELOG.md`
+
 ## 2026-12-26
 
 - **Description**: Experience adds Research Assistant to Prof. Michael Santoro at the Leavey School of Business (Sep 2025 to Apr 2026, strategy triangle). Path adds a two-sentence vision story ("I started in the lab...") and a clearer vision line: "Turning lab discoveries into products patients can use." Contact line now reads "Summer 2027 internships in biotech product and strategy, with an eye to full-time after I graduate. Bay Area." New photo row under the "Programs I ran" cards, one per event in card order: Personal Branding workshop with Jeanel Carlson (cropped above Eva's script), HPE Campus Tour (zoomed in on the group) and the GWiB x Women of SaaS event. The Women of SaaS card is relabeled "Keynote + panel" with "GWiB x Women of SaaS, Santa Clara University" under the title, since it was a joint event with a keynote and a panel. Path photos are now Fig. 4 Lin-Zhi team, Fig. 5 Pitching Chewsy (Eva's gut-healthy boba alternative) at the SCU Ciocca Center Pitch Lab, 2026, and Fig. 6 the GWiB board; the CampusConnect photo was removed.

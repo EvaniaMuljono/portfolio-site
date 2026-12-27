@@ -77,3 +77,4 @@ npm run lint      # ESLint
 ## Changelog Rule
 - After every code change, always add an entry to `CHANGELOG.md` (Eva's standing instruction, Dec 2026: no need to ask)
 - Changelog entries must include: **Description** (what changed), **Why** (reason), **Date**, and **Files changed**
+- Safeguard: a git pre-push hook blocks any push whose commits change files without touching `CHANGELOG.md` (empty commits pass). Source: `scripts/pre-push`. After a fresh clone, install it with `cp scripts/pre-push .git/hooks/pre-push && chmod +x .git/hooks/pre-push`. Override only in an emergency: `git push --no-verify`
